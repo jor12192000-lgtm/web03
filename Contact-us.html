@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聯絡我們</title>
+    <link rel="stylesheet" href="./styles/style-20251204.css">
+    <style>
+        
+        .contact-content {
+            display: flex;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .contact-info, .contact-form-container {
+            flex-basis: 48%; 
+        }
+
+        
+        .contact-info h3 {
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+            margin-top: 0;
+            color: #333;
+        }
+
+        .contact-info p {
+            line-height: 1.8;
+        }
+
+        
+        .contact-form-container {
+            background: #f9f9f9;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .contact-form input[type="text"],
+        .contact-form input[type="email"],
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        .contact-form textarea {
+            resize: vertical; 
+            min-height: 150px;
+        }
+
+        .contact-form button[type="submit"] {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background-color: #28a745; 
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1.1em;
+            transition: background-color 0.3s;
+        }
+
+        .contact-form button[type="submit"]:hover {
+            background-color: #1e7e34;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="./Icons/black logo.svg" alt="Logo" />
+            <h1>火奴魯魯-檀香山旅遊租借服務</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="./index-20251204.html">首頁</a></li>
+                <li><a href="./about-us.html" target="_blank">關於我們</a></li>
+                <li><a href="./Member-Login.html" target="_blank">會員登入</a></li>
+                <li><a href="./Contact-us.html" target="_blank">聯絡我們</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-title" style="text-align: center;">聯絡我們</div>
+
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>🌊 準備好探索夏威夷了嗎？</h3>
+                <p>
+                    無論您是對我們的衝浪板、浮潛裝備，或是其他旅遊租借服務有任何疑問，我們都非常樂意為您服務！
+                </p>
+
+                <h3>☎️ 我們的聯絡方式</h3>
+                <p>
+                    <strong>客服電話:</strong> (808) 555-HIWA <br>
+                    <strong>電子郵件:</strong> support@hawaiirentals.com <br>
+                    <strong>服務時間:</strong> 每日上午 9:00 至 下午 5:00 (夏威夷標準時間)
+                </p>
+
+                <h3>📍 我們的服務站點 </h3>
+                <p>
+                    夏威夷 檀香山 威基基海灘大道 123 號<br>
+                    (123 Waikiki Beach Ave, Honolulu, HI 96815)
+                </p>
+                </div>
+
+            <div class="contact-form-container">
+                <h3>📝 留下您的訊息</h3>
+                <form action="#" method="post" class="contact-form">
+                    <label for="name">您的姓名 *</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">電子郵件 *</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="phone">電話號碼 (選填)</label>
+                    <input type="text" id="phone" name="phone">
+
+                    <label for="subject">主旨 *</label>
+                    <input type="text" id="subject" name="subject" required>
+
+                    <label for="message">您的訊息 *</label>
+                    <textarea id="message" name="message" required></textarea>
+
+                    <button type="submit">送出訊息</button>
+                    <p style="font-size: 0.8em; text-align: center; margin-top: 15px;">* 必填欄位</p>
+                </form>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

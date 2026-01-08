@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>運送地點與服務範圍</title>
+    <link rel="stylesheet" href="./styles/style-20251204.css">
+    <style>
+        /* 樣式範例：建議將此移動到 style-20251204.css 或新的 shipping.css */
+        
+        .shipping-content {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .service-section {
+            background: #f4f7f9;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            border-left: 5px solid #007bff; /* 服務重點色 */
+        }
+        
+        .service-section h3 {
+            color: #007bff;
+            margin-top: 0;
+            border-bottom: 1px dashed #ccc;
+            padding-bottom: 10px;
+        }
+
+        .location-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* 自動適應寬度 */
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .location-card {
+            padding: 20px;
+            background: white;
+            border: 1px solid #eee;
+            border-radius: 6px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s;
+        }
+
+        .location-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .location-card h4 {
+            color: #333;
+            margin-top: 0;
+            font-size: 1.3em;
+        }
+        
+        .location-card ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .location-card ul li {
+            padding: 5px 0;
+            border-bottom: 1px dotted #e0e0e0;
+        }
+        
+        .note {
+            margin-top: 30px;
+            padding: 15px;
+            background-color: #fff3cd; /* 警告/提醒色 */
+            color: #856404;
+            border: 1px solid #ffeeba;
+            border-radius: 5px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="./Icons/black logo.svg" alt="Logo" />
+            <h1>火奴魯魯-檀香山旅遊租借服務</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="./index-20251204.html">首頁</a></li>
+                <li><a href="./about-us.html" target="_blank">關於我們</a></li>
+                <li><a href="./Member-Login.html" target="_blank">會員登入</a></li>
+                <li><a href="./Contact-us.html" target="_blank">聯絡我們</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-title" style="text-align: center;">運送地點與服務範圍</div>
+
+        <div class="shipping-content">
+
+            <div class="service-section">
+                <h3>🌴 服務概覽：我們在哪裡提供租借服務？</h3>
+                <p>
+                    我們的租借服務主要集中在瓦胡島（O‘ahu）。為了讓您的夏威夷假期更輕鬆，我們提供方便的**定點取貨**以及**付費運送**服務至主要的飯店與度假村。
+                </p>
+            </div>
+
+            <div class="service-section">
+                <h3>📍 瓦胡島（O‘ahu）主要服務區域</h3>
+                
+                <div class="location-grid">
+                    
+                    <div class="location-card">
+                        <h4>檀香山 (Honolulu) / 威基基 (Waikiki)</h4>
+                        <p>這是我們服務最密集的區域，提供免費或低價運送。</p>
+                        <ul>
+                            <li>✔️ 主要飯店與度假村</li>
+                            <li>✔️ 指定取貨點 (Waikiki Beach Center)</li>
+                        </ul>
+                    </div>
+
+                    <div class="location-card">
+                        <h4>西海岸 (West Side)</h4>
+                        <p>如 Ko Olina 區域的度假村，可能需支付少量運費。</p>
+                        <ul>
+                            <li>✔️ Ko Olina 度假村群</li>
+                            <li>⚠️ 運送時間較長，請提前預訂</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="location-card">
+                        <h4>北海岸 (North Shore)</h4>
+                        <p>專為衝浪客準備！提供至主要衝浪區周邊的定點取貨。</p>
+                        <ul>
+                            <li>✔️ Haleiwa 鎮周邊</li>
+                            <li>✔️ Turtle Bay 區域</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="location-card">
+                        <h4>東海岸 (East Side)</h4>
+                        <p>主要涵蓋 Kailua 和 Lanikai 區域，需視情況計算運費。</p>
+                        <ul>
+                            <li>✔️ Kailua 住宅區 (特定時間)</li>
+                            <li>❌ 較偏遠的海灘需額外報價</li>
+                        </ul>
+                    </div>
+                    
+                </div>
+            </div>
+
+            <div class="note">
+                <h4>⚠️ 運送重要須知</h4>
+                <p>
+                    <strong>運費：</strong> 運費將根據租借物品的體積、重量以及運送地址的遠近計算，結帳時將會顯示具體費用。<br>
+                    <strong>其他島嶼：</strong> 目前我們的服務僅限於<strong>瓦胡島（O‘ahu）</strong>。如需跨島服務，請直接 <a href="./Contact-us.html">聯絡我們</a> 洽詢。
+                </p>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
